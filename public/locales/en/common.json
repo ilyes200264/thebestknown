@@ -338,5 +338,20 @@
   "partners": {
     "title": "Our Trusted Partners",
     "subtitle": "We collaborate with industry leaders to deliver exceptional results"
+  },
+  "portal": {
+    "bestknown": {
+      "title": "Welcome to Bestknown",
+      "subtitle": "Please choose your destination",
+      "kurtek": {
+        "title": "Kurtek",
+        "desc": "Visit kurtek.com"
+      },
+      "angitha": {
+        "title": "Angitha",
+        "desc": "Go to the main site"
+      },
+      "managedBy": "All under the management of Sivanathan"
+    }
   }
 }

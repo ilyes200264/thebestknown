@@ -338,5 +338,20 @@
   "partners": {
     "title": "Nos Partenaires de Confiance",
     "subtitle": "Nous collaborons avec des leaders de l'industrie pour offrir des résultats exceptionnels"
+  },
+  "portal": {
+    "bestknown": {
+      "title": "Bienvenue sur Bestknown",
+      "subtitle": "Veuillez choisir votre destination",
+      "kurtek": {
+        "title": "Kurtek",
+        "desc": "Visiter kurtek.com"
+      },
+      "angitha": {
+        "title": "Angitha",
+        "desc": "Accéder au site principal"
+      },
+      "managedBy": "Le tout sous la gestion de Sivanathan"
+    }
   }
 }

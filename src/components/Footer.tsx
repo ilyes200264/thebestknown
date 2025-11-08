@@ -19,13 +19,13 @@ const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
 
   const quickLinks = [
-    { name: t('footer.quickLinks.home'), href: '/' },
-    { name: t('footer.quickLinks.about'), href: '/about' },
-    { name: t('footer.quickLinks.services'), href: '/services' },
-    { name: t('footer.quickLinks.projects'), href: '/projects' },
+    { name: t('footer.quickLinks.home'), href: '/angitha' },
+    { name: t('footer.quickLinks.about'), href: '/angitha/about' },
+    { name: t('footer.quickLinks.services'), href: '/angitha#services' },
+    { name: t('footer.quickLinks.projects'), href: '/angitha/projects' },
     {
       name: t('footer.quickLinks.contact'),
-      href: '#contact',
+      href: '/angitha#contact',
       className: 'text-[#961d1f] hover:text-[#7a1619] transition-colors duration-200',
     },
   ];
@@ -48,7 +48,7 @@ const Footer: React.FC = () => {
   ];
 
   const handleGetQuote = () => {
-    router.push('/#contact');
+    router.push('/angitha#contact');
   };
 
   return (

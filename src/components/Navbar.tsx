@@ -44,31 +44,31 @@ const Navbar: React.FC<NavbarProps> = ({ className = '' }) => {
       {/* Desktop Navigation Links */}
       <div className='hidden md:flex items-center gap-8 text-white text-sm font-medium'>
         <Link
-          href='/'
+          href='/angitha'
           className='font-semibold hover:text-[#961d1f] transition-all duration-200 px-3 py-2 rounded-md hover:bg-gray-50 relative'
         >
           {t('home', { ns: 'navigation' })}
         </Link>
         <Link
-          href='#services'
+          href='/angitha#services'
           className='hover:text-[#961d1f] transition-all duration-200 px-3 py-2 rounded-md hover:bg-gray-50'
         >
           {t('services', { ns: 'navigation' })}
         </Link>
         <Link
-          href='/about'
+          href='/angitha/about'
           className='hover:text-[#961d1f] transition-all duration-200 px-3 py-2 rounded-md hover:bg-gray-50'
         >
           {t('about', { ns: 'navigation' })}
         </Link>
         <Link
-          href='/Blog'
+          href='/angitha/Blog'
           className='hover:text-[#961d1f] transition-all duration-200 px-3 py-2 rounded-md hover:bg-gray-50'
         >
           Blog
         </Link>   
         <Link
-          href='/#contact'
+          href='/angitha#contact'
           className='hover:text-[#961d1f] transition-all duration-200 px-3 py-2 rounded-md hover:bg-gray-50'
         >
           {t('contact', { ns: 'navigation' })}
@@ -111,35 +111,35 @@ const Navbar: React.FC<NavbarProps> = ({ className = '' }) => {
       >
         <div className='flex flex-col py-4 '>
           <Link
-            href='/'
+            href='/angitha'
             className='px-6 py-4 text-[#2d2e2e] font-semibold hover:bg-gray-50 hover:text-[#961d1f] transition-all duration-200 border-l-3 border-transparent hover:border-[#961d1f]'
             onClick={closeMobileMenu}
           >
             {t('home', { ns: 'navigation' })}
           </Link>
           <Link
-            href='/services'
+            href='/angitha#services'
             className='px-6 py-4 text-[#2d2e2e] font-medium hover:bg-gray-50 hover:text-[#961d1f] transition-all duration-200 border-l-3 border-transparent hover:border-[#961d1f]'
             onClick={closeMobileMenu}
           >
             {t('services', { ns: 'navigation' })}
           </Link>
           <Link
-            href='/about'
+            href='/angitha/about'
             className='px-6 py-4 text-[#2d2e2e] font-medium hover:bg-gray-50 hover:text-[#961d1f] transition-all duration-200 border-l-3 border-transparent hover:border-[#961d1f]'
             onClick={closeMobileMenu}
           >
             {t('about', { ns: 'navigation' })}
           </Link>
           <Link
-            href='/projects'
+            href='/angitha/projects'
             className='px-6 py-4 text-[#2d2e2e] font-medium hover:bg-gray-50 hover:text-[#961d1f] transition-all duration-200 border-l-3 border-transparent hover:border-[#961d1f]'
             onClick={closeMobileMenu}
           >
             {t('projects', { ns: 'navigation' })}
           </Link>
           <Link
-            href='/#contact'
+            href='/angitha#contact'
             className='px-6 py-4 text-[#2d2e2e] font-medium hover:bg-gray-50 hover:text-[#961d1f] transition-all duration-200 border-l-3 border-transparent hover:border-[#961d1f]'
             onClick={closeMobileMenu}
           >

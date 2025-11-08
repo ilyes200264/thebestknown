@@ -21,7 +21,7 @@ const TopBanner: React.FC = () => {
             onClick={() => {
               // Vérification côté client pour éviter l'erreur SSR
               if (typeof window !== 'undefined') {
-                window.location.href = '/about';
+                window.location.href = '/angitha/about';
               }
             }}
           >
